@@ -19,7 +19,6 @@ form.addEventListener("submit", function (event) {
     errorMessage.style.display = "none";
     emailInput.classList.remove("input-error");
 
-    // Показываем success message
     userEmail.textContent = emailInput.value;
     content.style.display = "none";
     img.style.display = "none";
@@ -27,10 +26,9 @@ form.addEventListener("submit", function (event) {
   }
 });
 
-// При нажатии Dismiss возвращаем форму
 dismissBtn.addEventListener("click", () => {
   successMessage.style.display = "none";
   content.style.display = "block";
   img.style.display = "block";
-  emailInput.value = ""; // очищаем поле
+  emailInput.value = "";
 });
